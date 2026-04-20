@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Colors — Semantic</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:24px; background:#fff; font-family:var(--font-sans); }
+  .row { display:grid; grid-template-columns: repeat(2, 1fr); gap:12px; }
+  .pair { display:flex; align-items:center; gap:12px; border:1px solid var(--border-subtle); border-radius:12px; padding:10px 14px; }
+  .dot { width:32px; height:32px; border-radius:999px; flex-shrink:0; }
+  .label { font-size:12px; }
+  .label b { display:block; font-size:14px; color:var(--fg-1); font-weight:700; }
+  .label span { color: var(--fg-2); }
+</style></head>
+<body>
+  <div class="row">
+    <div class="pair"><div class="dot" style="background:#16348c"></div><div class="label"><b>info</b><span>#16348c · brand blue</span></div></div>
+    <div class="pair"><div class="dot" style="background:#16a34a"></div><div class="label"><b>success</b><span>#16a34a · loan approved</span></div></div>
+    <div class="pair"><div class="dot" style="background:#f59e0b"></div><div class="label"><b>warning</b><span>#f59e0b · action needed</span></div></div>
+    <div class="pair"><div class="dot" style="background:#dc2626"></div><div class="label"><b>danger</b><span>#dc2626 · errors, overdue</span></div></div>
+  </div>
+</body></html>

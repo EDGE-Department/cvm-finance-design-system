@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Colors — Brand</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:24px; background:#fff; }
+  .row { display:flex; gap:14px; }
+  .swatch { flex:1; border-radius:14px; overflow:hidden; border:1px solid var(--border-subtle); }
+  .chip { height:78px; display:flex; align-items:flex-end; padding:10px 12px; }
+  .chip.blue { background:var(--cvm-blue); }
+  .chip.navy { background:var(--cvm-navy); }
+  .chip.yellow { background:var(--cvm-yellow); }
+  .chip.white { background:#fff; border-bottom:1px solid var(--border-subtle); }
+  .chip-tag { font-family: var(--font-sans); font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#fff; }
+  .chip.yellow .chip-tag { color: var(--cvm-blue); }
+  .chip.white .chip-tag { color: var(--fg-2); }
+  .meta { padding:8px 12px; font-family:var(--font-sans); font-size:11px; color:var(--fg-2); display:flex; justify-content:space-between; }
+  .meta b { color: var(--fg-1); font-weight:700; }
+</style></head>
+<body>
+  <div class="row">
+    <div class="swatch"><div class="chip blue"><span class="chip-tag">Primary</span></div><div class="meta"><b>Blue</b><span>#16348c</span></div></div>
+    <div class="swatch"><div class="chip navy"><span class="chip-tag">Text / Deep</span></div><div class="meta"><b>Navy</b><span>#0a2540</span></div></div>
+    <div class="swatch"><div class="chip yellow"><span class="chip-tag">Accent</span></div><div class="meta"><b>Yellow</b><span>#FFC20E</span></div></div>
+    <div class="swatch"><div class="chip white"><span class="chip-tag" style="color:var(--fg-2)">Canvas</span></div><div class="meta"><b>White</b><span>#ffffff</span></div></div>
+  </div>
+</body></html>

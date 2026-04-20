@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" fill="none">
+  
+  <circle cx="60" cy="60" r="54" fill="#16348c"></circle>
+  
+  <text x="60" y="72" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif" font-weight="900" font-size="32" fill="#FFC20E" letter-spacing="-1">CVM</text>
+  
+  <text x="130" y="70" font-family="Arial Black, Helvetica, sans-serif" font-weight="900" font-size="36" fill="#16348c" letter-spacing="-0.5">FINANCE</text>
+  
+  <text x="135" y="96" font-family="&#39;Caveat&#39;,&#39;Brush Script MT&#39;,cursive" font-style="italic" font-size="22" fill="#16348c">Sulit ka dito!</text>
+</svg>

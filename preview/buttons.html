@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Buttons</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding:26px; background:#fff; font-family: var(--font-sans); }
+  .row { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+  .btn { display:inline-flex; align-items:center; gap:8px; font-family:var(--font-sans); font-weight:700; font-size:16px; height:52px; padding:0 26px; border-radius:999px; border:0; cursor:pointer; transition: all .2s var(--ease-out); }
+  .btn-primary { background:var(--cvm-blue); color:#fff; box-shadow: var(--shadow-brand); }
+  .btn-primary:hover { background: var(--cvm-blue-600); transform: translateY(-1px); }
+  .btn-accent { background: var(--cvm-yellow); color: var(--cvm-blue); box-shadow: var(--shadow-accent); }
+  .btn-accent:hover { background: var(--cvm-yellow-600); }
+  .btn-outline { background:#fff; color: var(--cvm-blue); border:2px solid var(--cvm-blue); }
+  .btn-outline:hover { background: var(--cvm-blue); color:#fff; }
+  .btn-ghost { background:transparent; color: var(--cvm-blue); font-weight:700; }
+  .btn-ghost:hover { background: var(--gray-100); }
+  .btn-sm { height:40px; font-size:14px; padding:0 18px; }
+</style></head>
+<body>
+  <div class="row">
+    <button class="btn btn-primary">Apply Now →</button>
+    <button class="btn btn-accent">Compute My Loan</button>
+    <button class="btn btn-outline">Find a Branch</button>
+    <button class="btn btn-ghost">Learn more</button>
+    <button class="btn btn-primary btn-sm">Small</button>
+  </div>
+</body></html>
